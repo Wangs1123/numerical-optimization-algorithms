@@ -1,0 +1,11 @@
+# MATLAB
+*.m~*
+*.asv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
